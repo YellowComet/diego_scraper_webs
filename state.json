@@ -2698,7 +2698,7 @@
     "disponible": true,
     "nombre": "Booster Box Pokémon 30 Aniversario Celebraciones | Japonés",
     "tienda": "TCG Level",
-    "precio": "159,90 €",
+    "precio": "155,90 €",
     "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/booster-box-30-aniversario-celebraciones-japones.png?v=1789556004"
   },
   "https://flashstore.es/producto/celebraciones-30th-premium-set-espeon-umbreon/": {
@@ -3853,9 +3853,9 @@
   },
   "https://flashstore.es/producto/celebraciones-30th-premium-figure-collection/": {
     "disponible": true,
-    "nombre": "Celebraciones 30th Premium Figure Collection",
+    "nombre": "[BF] Celebraciones 30th Premium Figure Collection",
     "tienda": "Flash Store",
-    "precio": "69,90 €",
+    "precio": "64,90 €",
     "img": "https://flashstore.es/wp-content/uploads/2026/11/celeb30th.jpg"
   },
   "https://cardzone.es/products/set-completo-first-partner-celebracion-30-aniversario-japones": {
@@ -3902,10 +3902,10 @@
     "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Booster_Box_30_Aniversario_POKEMON_30th_Celebration_Coreano.png?v=1794311730"
   },
   "https://flashstore.es/producto/celebraciones-30th-booster-box-sin-plastico-2/": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "Celebraciones 30th Booster Box *Sin Plastico*",
     "tienda": "Flash Store",
-    "precio": "164,90 €",
+    "precio": "149,90 €",
     "img": "https://flashstore.es/wp-content/uploads/2026/09/30thjp.jpg"
   },
   "https://flashstore.es/producto/celebraciones-30th-tech-sticker/": {
@@ -4239,7 +4239,7 @@
     "img": "https://flashstore.es/wp-content/uploads/2026/11/dia.jpg"
   },
   "https://flashstore.es/producto/celebraciones-30th-ultra-premium-collection-umbreon/": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "Celebraciones 30th Ultra Premium Collection Umbreon",
     "tienda": "Flash Store",
     "precio": "389,90 €",
