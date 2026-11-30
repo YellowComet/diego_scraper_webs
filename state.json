@@ -2705,7 +2705,7 @@
     "disponible": true,
     "nombre": "[BF] Celebraciones 30th Premium Set Espeon Umbreon",
     "tienda": "Flash Store",
-    "precio": "129,90 €",
+    "precio": "127,90 €",
     "img": "https://flashstore.es/wp-content/uploads/2026/09/deckjp.jpg"
   },
   "https://sunnystore.es/products/caja-pokemon-3oth-celebration-m6a-japones": {
@@ -3546,9 +3546,9 @@
   },
   "https://flashstore.es/producto/celebraciones-30th-first-partner-set/": {
     "disponible": true,
-    "nombre": "Celebraciones 30th First Partner Set",
+    "nombre": "[BF] Celebraciones 30th First Partner Set",
     "tienda": "Flash Store",
-    "precio": "159,90 €",
+    "precio": "146,90 €",
     "deseo": 30.0,
     "img": "https://flashstore.es/wp-content/uploads/2026/10/deck30th.jpg"
   },
