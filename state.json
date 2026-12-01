@@ -3494,7 +3494,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0903/4468/5895/files/0thAnniversaryBinderCollection_ESPANOL_IPokedexCardsIElementCollectorIPokemonTCG.jpg?v=1792064290"
   },
   "https://iberiancollect.com/products/lata-pokemon-30-aniversario-ex-tin-espanol": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "Lata Pokémon 30 Aniversario EX Tin, Español",
     "tienda": "Iberian Collect",
     "precio": "50,00 €",
@@ -4429,5 +4429,12 @@
     "tienda": "Darizard9",
     "precio": "99,99 €",
     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/266941.png?v=1788957919"
+  },
+  "https://todohits.com/products/ditto-30-aniversario-premium-collection-pokemon-ingles": {
+    "disponible": false,
+    "nombre": "Ditto 30 Aniversario Premium Collection | POKÉMON | Inglés",
+    "tienda": "TodoHits",
+    "precio": "95,00 €",
+    "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Ditto_30_Aniversario_Premium_Collection_POKEMON_Ingles.jpg?v=1796131800"
   }
 }
