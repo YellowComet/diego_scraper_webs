@@ -3604,7 +3604,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/mini-lata-tin-celebracion-30-aniversario-30th-celebration-anniversary-cartas-pokemon-tcg-ingles.jpg?v=1793034119"
   },
   "https://sunnystore.es/products/mini-lata-pokemon-30-aniversario-celebraciones-espanol": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "MINI LATA POKEMON 30 ANIVERSARIO CELEBRACIONES (ESPAÑOL)",
     "tienda": "Sunny Store",
     "precio": "19,90 €",
@@ -4416,10 +4416,17 @@
     "img": "https://cdn.shopify.com/s/files/1/0902/6758/2731/files/pack-2-upc-30-aniversario-espanol-dia-noche.jpg?v=1795891566"
   },
   "https://www.darizard9.com/products/bundle-30-anivrsrio": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "Bundle 30 Aniversario",
     "tienda": "Darizard9",
     "precio": "54,99 €",
     "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/266944.png?v=1790675628"
+  },
+  "https://www.darizard9.com/products/caja-de-entrnador-elte-celeracion-30-anivrario": {
+    "disponible": true,
+    "nombre": "Caja de Entrenador Elite 30 Aniversario",
+    "tienda": "Darizard9",
+    "precio": "99,99 €",
+    "img": "https://cdn.shopify.com/s/files/1/0549/2434/5525/files/266941.png?v=1788957919"
   }
 }
