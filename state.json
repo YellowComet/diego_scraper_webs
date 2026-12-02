@@ -909,14 +909,14 @@
     "disponible": false,
     "nombre": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
     "tienda": "JJCOLLECTION",
-    "precio": "277,00 €",
+    "precio": "278,00 €",
     "img": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/UPC-UMBREON-1-Photoroom.png?v=1786038031"
   },
   "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol": {
     "disponible": false,
     "nombre": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
     "tienda": "JJCOLLECTION",
-    "precio": "277,00 €",
+    "precio": "278,00 €",
     "img": "https://cdn.shopify.com/s/files/1/0959/4431/1113/files/UPC-1-Photoroom.png?v=1786037560"
   },
   "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-espanol": {
@@ -2856,7 +2856,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/30-aniversario-tech-sticker-collection-2-espanol.webp?v=1789571412"
   },
   "https://sunnystore.es/products/etb-pokemon-3oth-celebraciones-elite-trainer-box-espanol": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "ETB POKEMON 30TH CELEBRACIONES ELITE TRAINER BOX (ESPAÑOL)",
     "tienda": "Sunny Store",
     "precio": "84,90 €",
@@ -4437,5 +4437,19 @@
     "tienda": "TodoHits",
     "precio": "95,00 €",
     "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Ditto_30_Aniversario_Premium_Collection_POKEMON_Ingles.jpg?v=1796131800"
+  },
+  "https://sunnystore.es/products/upc-pokemon-ultra-premium-collection-30th-celebrations-espanol": {
+    "disponible": true,
+    "nombre": "UPC POKEMON ULTRA PREMIUM COLLECTION 30TH CELEBRATIONS (ESPAÑOL)",
+    "tienda": "Sunny Store",
+    "precio": "349,90 €",
+    "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/upc_30aniversario_estudio_blanco_espanol.jpg?v=1796198153"
+  },
+  "https://sunnystore.es/products/pokemon-premium-collection-ditto-30th-celebrations-ingles": {
+    "disponible": true,
+    "nombre": "POKEMON PREMIUM COLLECTION DITTO 30TH CELEBRATIONS (INGLÉS)",
+    "tienda": "Sunny Store",
+    "precio": "94,90 €",
+    "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Caja_Pokemon_Ditto_edicion_30._aniversario_espanol_copy.jpg?v=1796199176"
   }
 }
