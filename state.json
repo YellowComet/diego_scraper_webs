@@ -256,7 +256,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/mega-box-ex-heroes-ascendentes-esp.png?v=1779647811"
   },
   "https://sunnystore.es/products/first-partner-illustration-collection-serie-3-espanol-primer-companero": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "FIRST PARTNER ILLUSTRATION COLLECTION SERIE 3 (ESPAÑOL) - PRIMER COMPAÑERO",
     "tienda": "Sunny Store",
     "precio": "34,90 €",
@@ -326,7 +326,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/98OvWqngAMi6ZvDzagw7fQkBndFAaQqysySr9qBIcopy.webp?v=1774003379"
   },
   "https://sunnystore.es/products/first-partner-illustration-collection-serie-1-espanol": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "FIRST PARTNER ILLUSTRATION COLLECTION SERIE 1 (ESPAÑOL)",
     "tienda": "Sunny Store",
     "precio": "34,90 €",
