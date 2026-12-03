@@ -55,6 +55,7 @@
     "tienda": "Reino de Cartas",
     "precio": "29,99 €",
     "obj": 29.99,
+    "deseo": 30.0,
     "img": "https://reinodecartas.com/wp-content/uploads/2026/05/P11445-3D_First_Partner_Illustration_Collection_Series_2_Front_DOM_INTL_EN-3468x3399-09276f8-1.webp"
   },
   "https://flashstore.es/producto/first-partner-illustration-collection-series-3/": {
@@ -1669,8 +1670,8 @@
     "disponible": true,
     "nombre": "First Partner Series 3 | Primer Compañero 30 Aniversario",
     "tienda": "Pokemillon",
-    "precio": "28,90 €",
-    "obj": 28.9,
+    "precio": "25,90 €",
+    "obj": 25.9,
     "deseo": 30.0,
     "img": "https://cdn.shopify.com/s/files/1/0608/8045/3878/files/First_Partner_Series_3_30th_Anniversary_Pokemillon.png?v=1787862333"
   },
@@ -2633,8 +2634,8 @@
     "disponible": true,
     "nombre": "Pokémon TCG: First Partner Illustration Collection Series 3 (Español)",
     "tienda": "Reino de Cartas",
-    "precio": "28,99 €",
-    "obj": 28.99,
+    "precio": "24,99 €",
+    "obj": 24.99,
     "deseo": 30.0,
     "img": "https://reinodecartas.com/wp-content/uploads/2026/06/Primer-Companero-Serie-3.webp"
   },
@@ -4444,5 +4445,13 @@
     "tienda": "Sunny Store",
     "precio": "94,90 €",
     "img": "https://cdn.shopify.com/s/files/1/0807/9143/7609/files/Caja_Pokemon_Ditto_edicion_30._aniversario_espanol_copy.jpg?v=1796199176"
+  },
+  "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-tcg-coleccion-ilustracion-primer-companero-serie-1-espanol/": {
+    "disponible": true,
+    "nombre": "Pokémon TCG: First Partner Illustration Collection Serie 1 (Español)",
+    "tienda": "Reino de Cartas",
+    "precio": "39,99 €",
+    "deseo": 30.0,
+    "img": "https://reinodecartas.com/wp-content/uploads/2026/03/Pokemon-Primer-Companero-Reino-de-Cartas.jpg"
   }
 }
