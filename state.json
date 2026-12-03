@@ -51,7 +51,7 @@
   },
   "https://reinodecartas.com/tienda-tcg/pokemon-tcg/first-partner-illustration-collection-series-2-espanol/": {
     "disponible": true,
-    "nombre": "First Partner Illustration Collection Series 2 (Español)",
+    "nombre": "First Partner Series 2 en español",
     "tienda": "Reino de Cartas",
     "precio": "29,99 €",
     "obj": 29.99,
@@ -4448,9 +4448,9 @@
   },
   "https://reinodecartas.com/tienda-tcg/pokemon-tcg/pokemon-tcg-coleccion-ilustracion-primer-companero-serie-1-espanol/": {
     "disponible": true,
-    "nombre": "Pokémon TCG: First Partner Illustration Collection Serie 1 (Español)",
+    "nombre": "First Partner Series 1 en español",
     "tienda": "Reino de Cartas",
-    "precio": "39,99 €",
+    "precio": "34,99 €",
     "deseo": 30.0,
     "img": "https://reinodecartas.com/wp-content/uploads/2026/03/Pokemon-Primer-Companero-Reino-de-Cartas.jpg"
   }
