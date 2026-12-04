@@ -4464,5 +4464,12 @@
     "tienda": "UNSOBREMAS",
     "precio": "89,95 €",
     "img": "https://cdn.shopify.com/s/files/1/0931/2613/2061/files/ditto30.webp?v=1793891608"
+  },
+  "https://tcglevel.com/products/sobre-pokemon-30-aniversario-japones": {
+    "disponible": true,
+    "nombre": "Sobre Pokémon 30 Aniversario | Japonés",
+    "tienda": "TCG Level",
+    "precio": "9,10 €",
+    "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/booster-30-aniversario-pokemon-japones.png?v=1796370545"
   }
 }
