@@ -2569,10 +2569,10 @@
     "img": "https://flashstore.es/wp-content/uploads/2026/09/30celeb.jpg"
   },
   "https://labovedafriki.es/products/booster-box-30-aniversario-jp": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "Booster Box 30 Aniversario JP",
     "tienda": "La Boveda Friki",
-    "precio": "174,90 €",
+    "precio": "159,90 €",
     "img": "https://cdn.shopify.com/s/files/1/0971/8526/8052/files/Booster_box_30_aniversario_pokemon_tcg_la_boveda_friki.png?v=1789110780"
   },
   "https://www.pokemillon.com/products/pokemon-artistic-touch-30th-anniversary-celebration-pikachu-figure-set": {
@@ -2643,7 +2643,7 @@
     "disponible": true,
     "nombre": "Premium Deck Set - Espeon & Umbreon - 30 Aniversario JP",
     "tienda": "La Boveda Friki",
-    "precio": "159,90 €",
+    "precio": "149,90 €",
     "img": "https://cdn.shopify.com/s/files/1/0971/8526/8052/files/Premium_Deck_Set_Espeon___Umbreon_30_Aniversario_la_boveda_friki_2.png?v=1789111629"
   },
   "https://flashstore.es/producto/heroes-ascendentes-premium-poster-collection-gardevoir-lat/": {
@@ -3516,10 +3516,11 @@
     "img": "https://cdn.shopify.com/s/files/1/0952/6971/6315/files/upc_30aniv.webp?v=1791922124"
   },
   "https://labovedafriki.es/products/first-partner-collection-pokemon-30th-celebration": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "First Partner Collection Pokemon 30TH Celebration",
     "tienda": "La Boveda Friki",
-    "precio": "19,90 €",
+    "precio": "24,90 €",
+    "obj": 24.9,
     "deseo": 30.0,
     "img": "https://cdn.shopify.com/s/files/1/0971/8526/8052/files/first-partner-30-aniversario-japones-set-completo_957ffd63-280c-41a4-857e-eacbb1aacdae.png?v=1792337471"
   },
