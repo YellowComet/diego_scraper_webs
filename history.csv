@@ -172,7 +172,6 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-10-06 11:35,Mini Lata,Darizard9,30th Anniversary Mini Tin,"29,99 €",True,https://www.darizard9.com/products/30th-anniversary-mini-tin
 2026-10-06 13:07,Greninja Special Box Celebraciones 30 Aniversario | Celebrations 30th,Pokemillon,Greninja Special Box Celebraciones 30 Aniversario | Celebrations 30th,"33,95 €",True,https://www.pokemillon.com/products/greninja-special-box-celebraciones-30-aniversario-elite-celebrations-30th
 2026-10-06 14:01,Poster,AllinTCG,30th Anniversary Poster Collection [ESP],"34,95 €",True,https://allintcg.com/products/30th-anniversary-poster-collection-esp
-2026-10-06 14:25,EX Box,AllinTCG,EX Box - 30th Anniversary [ESP],"44,95 €",True,https://allintcg.com/products/ex-box-30th-anniversary-esp
 2026-10-07 10:02,Mini Lata,CardZone,Mini Lata Celebración 30 Aniversario - Español,"22,95 €",True,https://cardzone.es/products/mini-lata-celebracion-30-aniversario-espanol
 2026-10-07 10:02,Booster Bundle,CardZone,Booster Bundle Celebración 30 Aniversario - Español,"49,95 €",True,https://cardzone.es/products/booster-bundle-celebracion-30-aniversario-espanol
 2026-10-07 16:27,METACRILATO MAGNÉTICO PARA CARTAS 30 ANIVERSARIO POKEMON,Sunny Store,METACRILATO MAGNÉTICO PARA CARTAS 30 ANIVERSARIO POKEMON,"16,90 €",True,https://sunnystore.es/products/metacrilato-para-cartas-30-aniversario-pokemon
@@ -202,11 +201,6 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-10-27 15:25,Mini Lata,Sunny Store,MINI LATA POKEMON 30 ANIVERSARIO CELEBRACIONES (INGLÉS),"24,90 €",True,https://sunnystore.es/products/mini-lata-pokemon-30-aniversario-celebraciones-ingles
 2026-10-28 11:51,Coleccion Pegatinas Vol1,Pokemillon,Blister First Partner Vol 1 del 30 Aniversario,"22,99 €",True,https://www.pokemillon.com/products/30th-anniversary-first-partner-blister-vol-1
 2026-10-28 19:00,Coleccion Ilustracion,Metamorph Center,Pack 27 Promos First Partner 30th Celebration - Japonés,"62,95 €",True,https://metamorphcenter.com/products/pack-27-promos-first-partner-japones
-2026-10-29 07:18,Poster,Iberian Collect,"Coleccion Premium con poster , Héroes Ascendentes , Español,","84,99 €",False,https://iberiancollect.com/products/coleccion-premium-con-poster-heroes-ascendentes-espanol
-2026-10-29 07:18,Carta Mega Gengar ex de la colección Ascended Héroes,Iberian Collect,Carta Mega Gengar ex de la colección Ascended Héroes,"699,99 €",False,https://iberiancollect.com/products/carta-mega-gengar-ex-de-la-coleccion-ascended-heroes
-2026-10-29 07:18,ETB,Iberian Collect,"ETB Ascended Heroes , Ingles","174,99 €",False,https://iberiancollect.com/products/etb-ascended-heroes-ingles
-2026-10-29 07:18,Coleccion Ilustracion S3,Iberian Collect,First Partner Illustration Collection Series 3 ( Castellano),"29,97 €",True,https://iberiancollect.com/products/first-partner-illustration-collection-series-3-castellano-proximamente
-2026-10-29 07:18,ETB,Iberian Collect,"ETB 30 Aniversario, Celebraciones Pokémon","99,99 €",False,https://iberiancollect.com/products/etb-30-aniversario-celebraciones-pokemon
 2026-10-29 07:18,UPC,Iberian Collect,"UPC 30 Aniversario, Celebraciones Pokémon","199,99 €",False,https://iberiancollect.com/products/upc-30-aniversario-celebraciones-pokemon-proximamente
 2026-10-29 07:18,Coleccion Pegatinas,Iberian Collect,Tech Sticker Collection 30 Aniversario,"33,90 €",False,https://iberiancollect.com/products/tech-sticker-collection-30-aniversario
 2026-10-29 07:18,Booster Bundle,Iberian Collect,Booster Bundle 30 Aniversario,"54,95 €",False,https://iberiancollect.com/products/booster-bundle-30-aniversario
@@ -8202,3 +8196,8 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-12-07 20:14,30 Aniversario Premium Deck Set Espeon & Umbreon | POKÉMON | 30th Cele,TodoHits,30 Aniversario Premium Deck Set Espeon & Umbreon | POKÉMON | 30th Celebration Japonés,"183,00 €",False,https://todohits.com/products/30th-celebration-premium-deck-set-espeon-umbreon-pokemon-japones
 2026-12-07 20:14,UPC,Iberian Collect,"Case sellado UPC 30 aniversario , Inglés","1996,00 €",False,https://iberiancollect.com/products/case-sellado-upc-30-aniversario-ingles
 2026-12-07 22:39,Coleccion Pegatinas,AllinTCG,Tech Sticker Collection - 30th Anniversary [ESP],"32,95 €",True,https://allintcg.com/products/tech-sticker-collection-30th-anniversary-esp
+2026-12-07 22:49,Coleccion Ilustracion S2,AllinTCG,Collection box - First Partner II [ESP],"22,95 €",True,https://allintcg.com/products/collection-box-first-partner-ii-esp
+2026-12-07 22:49,Coleccion Ilustracion S3,AllinTCG,Collection box - First Partner III [ESP],"22,95 €",True,https://allintcg.com/products/collection-box-first-partner-iii-esp
+2026-12-07 22:49,Booster Bundle,Iberian Collect,Booster Bundle 30 Aniversario,"61,00 €",True,https://iberiancollect.com/products/booster-bundle-30-aniversario
+2026-12-07 22:49,Coleccion Pegatinas,AllinTCG,Blister Pack 2 Sobres - 30th Anniversary [ESP],"21,95 €",True,https://allintcg.com/products/blister-pack-2-sobres-30th-anniversary-esp
+2026-12-07 22:49,EX Box,AllinTCG,EX Box - 30th Anniversary [ESP],"39,95 €",True,https://allintcg.com/products/ex-box-30th-anniversary-esp
