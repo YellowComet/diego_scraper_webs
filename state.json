@@ -3635,11 +3635,10 @@
     "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/first-partnet-3rd-generation-japones_9d5a6b5e-813a-4337-abf8-c9ae9cfb2db4.png?v=1793131898"
   },
   "https://tcglevel.com/products/first-partner-pokemon-4th-generation-30th-celebration-japones": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "First Partner Pokémon 4th Generation 30th Celebration | Japonés",
     "tienda": "TCG Level",
     "precio": "23,90 €",
-    "obj": 23.9,
     "deseo": 30.0,
     "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/first-partnet-4th-generation-japones_a7ee12d7-f6d5-4d60-ae52-57c348c7e61d.png?v=1793132081"
   },
@@ -3679,11 +3678,10 @@
     "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/first-partnet-8th-generation-japones.png?v=1793135209"
   },
   "https://tcglevel.com/products/first-partner-pokemon-9th-generation-30th-celebration-japones": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "First Partner Pokémon 9th Generation 30th Celebration | Japonés",
     "tienda": "TCG Level",
     "precio": "23,90 €",
-    "obj": 23.9,
     "deseo": 30.0,
     "img": "https://cdn.shopify.com/s/files/1/0927/2308/5579/files/first-partnet-9th-generation-japones.png?v=1793135283"
   },
