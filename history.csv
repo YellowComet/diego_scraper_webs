@@ -199,15 +199,6 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-10-27 15:25,Mini Lata,Sunny Store,MINI LATA POKEMON 30 ANIVERSARIO CELEBRACIONES (INGLÉS),"24,90 €",True,https://sunnystore.es/products/mini-lata-pokemon-30-aniversario-celebraciones-ingles
 2026-10-28 11:51,Coleccion Pegatinas Vol1,Pokemillon,Blister First Partner Vol 1 del 30 Aniversario,"22,99 €",True,https://www.pokemillon.com/products/30th-anniversary-first-partner-blister-vol-1
 2026-10-28 19:00,Coleccion Ilustracion,Metamorph Center,Pack 27 Promos First Partner 30th Celebration - Japonés,"62,95 €",True,https://metamorphcenter.com/products/pack-27-promos-first-partner-japones
-2026-10-29 13:18,Caja 36,JJCOLLECTION,Pokémon TCG - 30th Celebration booster box (Japonés),"255,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-booster-box-japones
-2026-10-29 13:18,Coleccion Pegatinas,TodoHits,Blister 2 Sobres 30 Aniversario | POKÉMON | Español,"32,00 €",False,https://todohits.com/products/blister-2-sobres-30-aniversario-pokemon-espanol
-2026-10-29 13:18,Coleccion Pegatinas,TodoHits,Blister 3 Sobres 30 Aniversario | POKÉMON | Español,"48,00 €",False,https://todohits.com/products/blister-3-sobres-30-aniversario-pokemon-espanol
-2026-10-29 13:18,Poster,TodoHits,Poster Collection 30 Aniversario | POKÉMON | Español,"53,00 €",False,https://todohits.com/products/poster-collection-30-aniversario-pokemon-espanol
-2026-10-29 13:18,Lata,TodoHits,Lata Sylveon/Greninja Ex 30 Aniversario | 4 Sobres | POKÉMON | Español,"64,00 €",False,https://todohits.com/products/lata-sylveon-greninja-ex-30-aniversario-4-sobres-pokemon-espanol
-2026-10-29 13:18,ETB,TodoHits,ETB 30 Aniversario Pokemon | Elite Trainer Box | POKÉMON | Español,"128,00 €",False,https://todohits.com/products/etb-30-aniversario-pokemon-elite-trainer-box-pokemon-espanol
-2026-10-29 13:18,Coleccion Pegatinas,TodoHits,Blister 2 Sobres 30 Aniversario | POKÉMON | Inglés,"55,00 €",False,https://todohits.com/products/blister-2-sobres-30-aniversario-pokemon-ingles
-2026-10-29 13:18,Poster,TodoHits,Poster Collection 30 Aniversario | POKÉMON | Inglés,"72,00 €",False,https://todohits.com/products/poster-collection-30-aniversario-pokemon-ingles
-2026-10-29 13:18,Album,TodoHits,Binder Collection 30 Aniversario | POKÉMON | Inglés,"120,00 €",False,https://todohits.com/products/binder-collection-30-aniversario-pokemon-ingles
 2026-10-29 13:18,ETB,Iberian Collect,Combo Booster Box Perfect Order + ETB 30 Aniversario,"234,99 €",False,https://iberiancollect.com/products/combo-booster-box-perfect-order-etb-30-aniversario
 2026-10-29 13:18,ETB,Iberian Collect,"ETB 30 Aniversario, Celebraciones Pokémon, Español (con pequeñas roturas en el plástico) ideal para abrir","79,99 €",False,https://iberiancollect.com/products/etb-30-aniversario-celebraciones-pokemon-espanol-con-pequenas-roturas-en-el-plastico-ideal-para-abrir
 2026-10-29 13:18,Sobre,TodoHits,Sobre 30 Aniversario | POKÉMON | 30th Celebration Japonés,"20,00 €",False,https://todohits.com/products/sobre-30-aniversario-pokemon-japones
@@ -8199,3 +8190,12 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-12-09 13:18,30 Aniversario Premium Deck Set Espeon & Umbreon | POKÉMON | 30th Cele,TodoHits,30 Aniversario Premium Deck Set Espeon & Umbreon | POKÉMON | 30th Celebration Japonés,"184,00 €",False,https://todohits.com/products/30th-celebration-premium-deck-set-espeon-umbreon-pokemon-japones
 2026-12-09 13:18,UPC,Iberian Collect,"Case sellado UPC 30 aniversario , Inglés","1998,00 €",False,https://iberiancollect.com/products/case-sellado-upc-30-aniversario-ingles
 2026-12-09 13:18,Coleccion Ilustracion,TodoHits,Set Completo x9 First Partner Card Set Japanese 30th Celebration | POKÉMON | Japonés,"189,00 €",False,https://todohits.com/products/japanese-30th-celebration-first-partner-card-set-pokemon-japones
+2026-12-09 14:18,Case x10,JJCOLLECTION,Pokémon TCG - Case X10 ETB Ascended Heroes (Español),"667,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-ascended-heroes-espanol
+2026-12-09 14:18,ETB,Iberian Collect,Combo ETB Ascended Héroes Inglés + Booster Box Equilibrio Perfecto+ Acrílico para la ETB,"323,00 €",False,https://iberiancollect.com/products/combo-etb-ascended-heroes-ingles-booster-box-equilibrio-perfecto
+2026-12-09 14:18,Carta Mega Gengar ex de la colección Ascended Héroes,Iberian Collect,Carta Mega Gengar ex de la colección Ascended Héroes,"778,00 €",False,https://iberiancollect.com/products/carta-mega-gengar-ex-de-la-coleccion-ascended-heroes
+2026-12-09 14:18,ETB,Iberian Collect,"ETB 30 Aniversario, Celebraciones Pokémon","112,00 €",False,https://iberiancollect.com/products/etb-30-aniversario-celebraciones-pokemon
+2026-12-09 14:18,UPC,Iberian Collect,"UPC 30 Aniversario, Celebraciones Pokémon","223,00 €",False,https://iberiancollect.com/products/upc-30-aniversario-celebraciones-pokemon-proximamente
+2026-12-09 14:18,Booster Bundle,Iberian Collect,Booster Bundle 30 Aniversario,"62,00 €",True,https://iberiancollect.com/products/booster-bundle-30-aniversario
+2026-12-09 14:18,UPC,Iberian Collect,"UPC 30 Aniversario, Celebraciones Pokémon, Inglés","445,00 €",False,https://iberiancollect.com/products/upc-30-aniversario-celebraciones-pokemon-ingles
+2026-12-09 14:18,UPC,Iberian Collect,"Case sellado UPC 30 aniversario , Inglés","1999,00 €",False,https://iberiancollect.com/products/case-sellado-upc-30-aniversario-ingles
+2026-12-09 14:18,UPC,Iberian Collect,"Pack de 2 UPC 30 Aniversario: Día (Espeon) + Noche (Umbreon), Español","778,00 €",False,https://iberiancollect.com/products/pack-upc-30-aniversario-espanol-dia-y-noche
