@@ -199,8 +199,6 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-10-27 15:25,Mini Lata,Sunny Store,MINI LATA POKEMON 30 ANIVERSARIO CELEBRACIONES (INGLÉS),"24,90 €",True,https://sunnystore.es/products/mini-lata-pokemon-30-aniversario-celebraciones-ingles
 2026-10-28 11:51,Coleccion Pegatinas Vol1,Pokemillon,Blister First Partner Vol 1 del 30 Aniversario,"22,99 €",True,https://www.pokemillon.com/products/30th-anniversary-first-partner-blister-vol-1
 2026-10-28 19:00,Coleccion Ilustracion,Metamorph Center,Pack 27 Promos First Partner 30th Celebration - Japonés,"62,95 €",True,https://metamorphcenter.com/products/pack-27-promos-first-partner-japones
-2026-10-29 13:18,EX Box,JJCOLLECTION,Pokémon TCG — 30th Celebration Greninja Ex Box | (Español),"53,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-box-espanol
-2026-10-29 13:18,Pokémon TCG — 30th Celebration Figure Collection Mewtwo | (Español),JJCOLLECTION,Pokémon TCG — 30th Celebration Figure Collection Mewtwo | (Español),"75,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo-espanol
 2026-10-29 13:18,Pokémon TCG — 30th Celebration Figure Collection Mew | (Español),JJCOLLECTION,Pokémon TCG — 30th Celebration Figure Collection Mew | (Español),"75,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mew-espanol
 2026-10-29 13:18,Coleccion Pegatinas (lucario),JJCOLLECTION,Pokémon TCG — 30th Celebration Tech Sticker Collection | Lucario  (Español),"39,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-tech-sticker-collection-lucario-espanol
 2026-10-29 13:18,Coleccion Pegatinas,JJCOLLECTION,Pokémon TCG — 30th Celebration Tech Sticker Collection | Alolan Exeggutor (Español),"39,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor-espanol
@@ -8199,3 +8197,5 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-12-09 12:25,Carta Mega Gengar ex de la colección Ascended Héroes,Iberian Collect,Carta Mega Gengar ex de la colección Ascended Héroes,"777,00 €",False,https://iberiancollect.com/products/carta-mega-gengar-ex-de-la-coleccion-ascended-heroes
 2026-12-09 12:25,ETB,Iberian Collect,"ETB Ascended Heroes , Ingles","195,00 €",False,https://iberiancollect.com/products/etb-ascended-heroes-ingles
 2026-12-09 12:25,UPC,Iberian Collect,"Pack de 2 UPC 30 Aniversario: Día (Espeon) + Noche (Umbreon), Español","777,00 €",False,https://iberiancollect.com/products/pack-upc-30-aniversario-espanol-dia-y-noche
+2026-12-09 12:41,Coleccion Ilustracion S2,AllinTCG,Collection box - First Partner II [ESP],"29,95 €",True,https://allintcg.com/products/collection-box-first-partner-ii-esp
+2026-12-09 12:41,Coleccion Ilustracion S3,AllinTCG,Collection box - First Partner III [ESP],"29,95 €",True,https://allintcg.com/products/collection-box-first-partner-iii-esp
