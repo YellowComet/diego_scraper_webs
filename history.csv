@@ -199,14 +199,6 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-10-27 15:25,Mini Lata,Sunny Store,MINI LATA POKEMON 30 ANIVERSARIO CELEBRACIONES (INGLÉS),"24,90 €",True,https://sunnystore.es/products/mini-lata-pokemon-30-aniversario-celebraciones-ingles
 2026-10-28 11:51,Coleccion Pegatinas Vol1,Pokemillon,Blister First Partner Vol 1 del 30 Aniversario,"22,99 €",True,https://www.pokemillon.com/products/30th-anniversary-first-partner-blister-vol-1
 2026-10-28 19:00,Coleccion Ilustracion,Metamorph Center,Pack 27 Promos First Partner 30th Celebration - Japonés,"62,95 €",True,https://metamorphcenter.com/products/pack-27-promos-first-partner-japones
-2026-10-30 07:32,Booster Bundle,TodoHits,Booster Bundle Ascended Heroes | POKÉMON | Inglés,"92,00 €",False,https://todohits.com/products/booster-bundle-heroes-ascendentes-pokemon-ingles
-2026-10-30 07:32,Poster,TodoHits,Premium Poster Collection Ascended Heroes | POKÉMON | Inglés,"137,00 €",False,https://todohits.com/products/premium-poster-collection-ascended-heroes-pokemon-ingles
-2026-10-30 07:32,Pin Collection,TodoHits,Deluxe Pin Collection Ascended Heroes | POKÉMON | Inglés,"57,00 €",False,https://todohits.com/products/deluxe-pin-collection-ascended-heroes-pokemon-ingles
-2026-10-30 07:32,Coleccion Ilustracion S1,TodoHits,First partner Series 1 Illustration Collection | POKÉMON | Español (Primer Compañero),"44,00 €",False,https://todohits.com/products/reserva-first-partner-illustration-collection-series-1-pokemon-espanol
-2026-10-30 07:32,Poster,TodoHits,Premium Poster Collection Heroes Ascendentes | POKÉMON | Español,"86,00 €",False,https://todohits.com/products/reserva-premium-poster-collection-heroes-ascendentes-pokemon-espanol
-2026-10-30 07:32,Pin Collection,TodoHits,Deluxe Pin Collection Heroes Ascendentes | POKÉMON | Español,"44,00 €",False,https://todohits.com/products/pin-collection-deluxe-heroes-ascendentes-pokemon-espanol
-2026-10-30 07:32,Mini Lata,TodoHits,Mini Lata Héroes Ascendentes | POKÉMON | Español,"20,00 €",False,https://todohits.com/products/mini-tin-heroes-ascendentes-pokemon-espanol
-2026-10-30 07:32,Coleccion Pegatinas,TodoHits,Blister 2 Sobres Héroes Ascendentes | POKÉMON | Español,"21,00 €",False,https://todohits.com/products/blister-2-sobres-heroes-ascendentes-pokemon-espanol
 2026-10-30 07:32,Coleccion Pegatinas,TodoHits,Tech Sticker 3 Sobres Ascended heroes | POKÉMON | Inglés,"32,00 €",False,https://todohits.com/products/tech-sticker-3-sobres-ascended-heroes-pokemon-ingles
 2026-10-30 07:32,Coleccion Pegatinas,TodoHits,Blister 3 Sobres Héroes Ascendentes | POKÉMON | Español,"32,00 €",False,https://todohits.com/products/blister-3-sobres-heroes-ascendentes-pokemon-espanol
 2026-10-30 07:32,ETB,TodoHits,ETB Heroes Ascendentes | Elite Trainer Box | POKÉMON | Español,"80,00 €",False,https://todohits.com/products/etb-heroes-ascendentes-elite-trainer-box-pokemon-espanol
@@ -8199,3 +8191,11 @@ fecha,clave,tienda,nombre,precio,disponible,url
 2026-12-10 17:16,UPC,TodoHits,Ultra Premium 30 Aniversario Espeon y Umbreon | POKÉMON | Español,"419,00 €",False,https://todohits.com/products/ultra-premium-30-aniversario-espeon-y-umbreon-pokemon-espanol
 2026-12-10 17:16,Coleccion Ilustracion,TodoHits,Set Completo x9 First Partner Card Set Japanese 30th Celebration | POKÉMON | Japonés,"188,00 €",False,https://todohits.com/products/japanese-30th-celebration-first-partner-card-set-pokemon-japones
 2026-12-10 17:16,UPC,Iberian Collect,"Pack de 2 UPC 30 Aniversario: Día (Espeon) + Noche (Umbreon), Español","772,00 €",False,https://iberiancollect.com/products/pack-upc-30-aniversario-espanol-dia-y-noche
+2026-12-10 18:20,Booster Bundle,JJCOLLECTION,Pokémon TCG - Booster Bundle 30th Celebration (Inglés & Español),"44,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-espanol
+2026-12-10 18:20,Case x10,JJCOLLECTION,Pokémon TCG - Case X10 ETB Ascended Heroes (Español),"661,00 €",False,https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-ascended-heroes-espanol
+2026-12-10 18:20,Carta Mega Gengar ex de la colección Ascended Héroes,Iberian Collect,Carta Mega Gengar ex de la colección Ascended Héroes,"771,00 €",False,https://iberiancollect.com/products/carta-mega-gengar-ex-de-la-coleccion-ascended-heroes
+2026-12-10 18:20,Coleccion Ilustracion S3,Iberian Collect,First Partner Illustration Collection Series 3 ( Castellano),"33,00 €",True,https://iberiancollect.com/products/first-partner-illustration-collection-series-3-castellano-proximamente
+2026-12-10 18:20,Coleccion Pegatinas,TodoHits,Blister 2 Sobres 30 Aniversario | POKÉMON | Español,"22,00 €",False,https://todohits.com/products/blister-2-sobres-30-aniversario-pokemon-espanol
+2026-12-10 18:20,Mini Lata,TodoHits,Mini Lata 30 Aniversario | POKÉMON | Español,"22,00 €",False,https://todohits.com/products/mini-lata-30-aniversario-pokemon-espanol
+2026-12-10 18:20,UPC,Iberian Collect,"Case sellado UPC 30 aniversario , Inglés","1982,00 €",False,https://iberiancollect.com/products/case-sellado-upc-30-aniversario-ingles
+2026-12-10 18:20,UPC,Iberian Collect,"Pack de 2 UPC 30 Aniversario: Día (Espeon) + Noche (Umbreon), Español","771,00 €",False,https://iberiancollect.com/products/pack-upc-30-aniversario-espanol-dia-y-noche
