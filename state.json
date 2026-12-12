@@ -2548,10 +2548,10 @@
     "img": "https://cdn.shopify.com/s/files/1/0971/8526/8052/files/Mini_Lata_30_amiversario_la_boveda_friki_b1dcba28-86f8-4f47-85b1-be8fa59c55c2.png?v=1785697018"
   },
   "https://labovedafriki.es/products/bundle-6-sobres-30-aniversario": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "Bundle 6 sobres 30 aniversario",
     "tienda": "La Boveda Friki",
-    "precio": "47,90 €",
+    "precio": "56,90 €",
     "img": "https://cdn.shopify.com/s/files/1/0971/8526/8052/files/Bundle_6_sobres_pokemon_30_aniversario_la_boveda_friki.jpg?v=1785696425"
   },
   "https://labovedafriki.es/products/blister-30-aniversario-tech-sticker": {
