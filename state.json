@@ -4322,8 +4322,8 @@
     "img": "https://cdn.shopify.com/s/files/1/0670/4860/3913/files/PK603933_POKEMON_30TH_TRU_ES_Newsletter_Principal_600x600_c22937a1-c5ca-4b3a-a91e-4fda6c544173.png?v=1789456463"
   },
   "https://factorycardstcg.com/products/tech-sticker-blister-3-sobres-heroes-ascendentes-espanol": {
-    "disponible": true,
-    "nombre": "POKEMON - Tech Sticker Blister 3 Sobres Héroes Ascendentes - Español",
+    "disponible": false,
+    "nombre": "Pokémon - Tech Sticker Blister 3 Sobres Héroes Ascendentes - Español",
     "tienda": "Factory Cards TCG",
     "precio": "30,00 €",
     "img": "https://cdn.shopify.com/s/files/1/0670/4860/3913/files/stickercollec.jpg?v=1770200564"
@@ -4490,5 +4490,13 @@
     "tienda": "Reino de Cartas",
     "precio": "9,99 €",
     "img": "https://reinodecartas.com/wp-content/uploads/2026/09/album-es-catalogo-ES.webp"
+  },
+  "https://factorycardstcg.com/products/pokemon-primer-companero-series-3-espanol": {
+    "disponible": false,
+    "nombre": "Pokémon - Primer Compañero Series 3 - Español",
+    "tienda": "Factory Cards TCG",
+    "precio": "25,00 €",
+    "deseo": 30.0,
+    "img": "https://cdn.shopify.com/s/files/1/0670/4860/3913/files/9668DD95-FA8F-41E0-AEE6-24A4C0F70974.jpg?v=1783694379"
   }
 }
