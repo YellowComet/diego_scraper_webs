@@ -818,7 +818,7 @@
     "disponible": false,
     "nombre": "Premium Poster Collection Ascended Heroes | POKÉMON | Inglés",
     "tienda": "TodoHits",
-    "precio": "133,00 €",
+    "precio": "132,00 €",
     "img": "https://cdn.shopify.com/s/files/1/0951/8681/3265/files/Premium_Poster_Collection_Ascended_Heroes_En_POKeMON_Ingles.png?v=1776497933"
   },
   "https://todohits.com/products/deluxe-pin-collection-ascended-heroes-pokemon-ingles": {
@@ -2260,7 +2260,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0902/6758/2731/files/15af66e8b235c9a4bd2093fc960c8635.jpg?v=1788503690"
   },
   "https://iberiancollect.com/products/booster-bundle-30-aniversario": {
-    "disponible": false,
+    "disponible": true,
     "nombre": "Booster Bundle 30 Aniversario",
     "tienda": "Iberian Collect",
     "precio": "61,00 €",
