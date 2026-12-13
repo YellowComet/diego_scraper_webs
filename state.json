@@ -4498,5 +4498,12 @@
     "precio": "25,00 €",
     "deseo": 30.0,
     "img": "https://cdn.shopify.com/s/files/1/0670/4860/3913/files/9668DD95-FA8F-41E0-AEE6-24A4C0F70974.jpg?v=1783694379"
+  },
+  "https://iberiancollect.com/products/etb-pokemon-center-30-aniversario-ingles": {
+    "disponible": true,
+    "nombre": "ETB Pokémon Center 30 Aniversario (30th Celebration), Inglés",
+    "tienda": "Iberian Collect",
+    "precio": "331,00 €",
+    "img": "https://cdn.shopify.com/s/files/1/0902/6758/2731/files/etb-pokemon-center-30-aniversario-ingles.jpg?v=1797191574"
   }
 }
