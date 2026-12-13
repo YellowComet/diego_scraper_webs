@@ -2078,7 +2078,7 @@
     "disponible": true,
     "nombre": "30th Anniversary Binder Collection [ENG]",
     "tienda": "AllinTCG",
-    "precio": "79,95 €",
+    "precio": "69,95 €",
     "img": "https://cdn.shopify.com/s/files/1/0952/6971/6315/files/30thpokemonanniversarybinder.webp?v=1787676758"
   },
   "https://allintcg.com/products/booster-bundle-30th-anniversary-eng": {
@@ -2099,7 +2099,7 @@
     "disponible": true,
     "nombre": "30th Anniversary Poster Collection [ENG]",
     "tienda": "AllinTCG",
-    "precio": "54,95 €",
+    "precio": "49,95 €",
     "img": "https://cdn.shopify.com/s/files/1/0952/6971/6315/files/30thpokemonanniversaryposter.webp?v=1787675774"
   },
   "https://allintcg.com/products/blister-pack-2-sobres-30th-anniversary-eng": {
@@ -2260,7 +2260,7 @@
     "img": "https://cdn.shopify.com/s/files/1/0902/6758/2731/files/15af66e8b235c9a4bd2093fc960c8635.jpg?v=1788503690"
   },
   "https://iberiancollect.com/products/booster-bundle-30-aniversario": {
-    "disponible": true,
+    "disponible": false,
     "nombre": "Booster Bundle 30 Aniversario",
     "tienda": "Iberian Collect",
     "precio": "61,00 €",
